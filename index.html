@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Image Gallery — Filter by Category (TypeScript)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap" id="app">
+    <h1>Image Gallery</h1>
+    <p class="lead">Filter images by category. Built with HTML, CSS, and TypeScript.</p>
+
+    <!-- Filter Buttons -->
+    <div class="filters"  aria-label="Filter images by category">
+      <button class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+      <button class="filter-btn" data-filter="nature" aria-pressed="false">Nature</button>
+      <button class="filter-btn" data-filter="architecture" aria-pressed="false">Architecture</button>
+      <button class="filter-btn" data-filter="people" aria-pressed="false">People</button>
+      <button class="filter-btn" data-filter="food" aria-pressed="false">Food</button>
+    </div>
+
+    <!-- Gallery -->
+    <div id="gallery" class="gallery">
+      <figure class="item" data-category="nature">
+        <img src="mountains.jpeg" alt="Green mountains">
+        <figcaption class="caption">
+          <span>Green Mountains</span>
+          <span class="badge">Nature</span>
+        </figcaption>
+      </figure>
+
+      <figure class="item" data-category="architecture">
+        <img src="building.jpeg" alt="Modern building">
+        <figcaption class="caption">
+          <span>Modern Building</span>
+          <span class="badge">Architecture</span>
+        </figcaption>
+      </figure>
+
+      <figure class="item" data-category="people nature">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=60" alt="Hiker">
+        <figcaption class="caption">
+          <span>Hiker</span>
+          <span class="badge">People • Nature</span>
+        </figcaption>
+      </figure>
+
+      <figure class="item" data-category="food">
+        <img src="food.jpeg" alt="Dessert">
+        <figcaption class="caption">
+          <span>Dessert</span>
+          <span class="badge">Food</span>
+        </figcaption>
+      </figure>
+
+        <figure class="item" data-category="food">
+        <img src="dessert.jpeg" alt="Dessert">
+        <figcaption class="caption">
+          <span>Dessert</span>
+          <span class="badge">Food</span>
+        </figcaption>
+      </figure>
+        <figure class="item" data-category="food">
+        <img src="desserts.jpeg" alt="Dessert">
+        <figcaption class="caption">
+          <span>Dessert</span>
+          <span class="badge">Food</span>
+        </figcaption>
+      </figure>
+      
+      <figure class="item" data-category="architecture people">
+        <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1200&q=60" alt="City Street">
+        <figcaption class="caption">
+          <span>City Street</span>
+          <span class="badge">Architecture</span>
+        </figcaption>
+      </figure>
+    </div>   
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+
